@@ -1,0 +1,22 @@
+create database evaluation;
+use evaluation;
+
+create table register(username varchar(30) primary key,
+password varchar(30),
+contact varchar(12),
+email varchar(30),
+address varchar(40));
+
+create table questions(question_id int,
+question varchar(500),
+optionA varchar(200),
+optionB varchar(200),
+optionC varchar(200),
+optionD varchar(200),
+correct varchar(200));
+
+create table evaluation(username varchar(50),
+question varchar(500),
+correct_answer varchar(200),
+student_answer varchar(200));
+
